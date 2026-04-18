@@ -1,0 +1,10 @@
+[
+  {
+    "id": "bb0898ad-1c13-45e7-addb-be155355baf5",
+    "userId": "89e99aa2-b51e-4f94-8aa0-0db1be186ac7",
+    "name": "Mon Laptop",
+    "type": "laptop",
+    "serialNumber": "SN-001",
+    "status": "active"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "94b0428b-24aa-4d31-a8eb-ea577a7dea7e",
+    "name": "Ali Ben Salah",
+    "email": "ali@example.com",
+    "password": "123456"
+  },
+  {
+    "id": "89e99aa2-b51e-4f94-8aa0-0db1be186ac7",
+    "name": "Ali Ben Salah",
+    "email": "user@example.com",
+    "password": "123456"
+  }
+]
